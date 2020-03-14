@@ -1,1 +1,1 @@
-Welcome to the gas wiki!
+### Projekt zespołowy GAS - Gainful Achivement System
