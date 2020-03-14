@@ -10,4 +10,5 @@ Zespół :
 Ważne linki :
 * Trello : https://trello.com/b/IoGWMsJa/gas-gainful-achivement-system
 * Git : https://github.com/RaqieT/gas
+* Discord : https://discord.gg/aG2tTJW
 
