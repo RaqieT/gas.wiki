@@ -1,1 +1,1 @@
-GoogleFit - dokumentacja
+https://developers.google.com/fit/overview
