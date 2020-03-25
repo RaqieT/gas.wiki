@@ -1,0 +1,1 @@
+Na spotkaniu ustalono :
