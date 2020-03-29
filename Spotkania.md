@@ -1,1 +1,1 @@
-Na spotkaniu ustalono :
+Lista spotkań dostępna z panelu pod zakładką _"Spotkania"_
