@@ -10,3 +10,6 @@ Bazując na uzyskanych informacjach, stworzony zostanie system nagród i osiągn
 Korzystająć z uprzejmości nauczycieli jednej ze szkół o profilu podstawowym i średnim, ankieta została rozesłana do uczniów z w przedziale wiekowym 15-19 lat.
 
 **Wyniki przeprowadzonego badania:**
+.
+.
+.
