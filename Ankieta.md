@@ -8,3 +8,5 @@ Formularz zawiera łącznie 3 pytania zamknięte i 4 pytania otwarte. Odpowiedzi
 Bazując na uzyskanych informacjach, stworzony zostanie system nagród i osiągnieć w aplikacji.
 
 Korzystająć z uprzejmości nauczycieli jednej ze szkół o profilu podstawowym i średnim, ankieta została rozesłana do uczniów z w przedziale wiekowym 15-19 lat.
+
+**Wyniki przeprowadzonego badania:**
