@@ -30,6 +30,7 @@ Jako użytkownik:
 Jako administrator:
 _****Administrator ma dostęp do wszystkich funkcjonalności użytkownika****_
 dodatkowo:
-1. Możliwość edycji kolorystyki interfejsu z poziomu aplikacji
-2. Dodawania/edycja/usuwanie wybranych osiągnieć
-3. Blokowanie lub dezaktywacji kont użytkowników
+1. Możliwość tworzenia kont użytkowników
+2. Możliwość edycji kolorystyki interfejsu z poziomu aplikacji
+3. Dodawania/edycja/usuwanie wybranych osiągnieć
+4. Blokowanie lub dezaktywacji kont użytkowników
