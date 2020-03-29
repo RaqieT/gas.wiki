@@ -17,3 +17,19 @@ _System informatyczny "aktywizacja ruchowa dzieci i młodzieży"_
 * Dostęp do widoku, w którym znajdują się wszystkie osiągnięcia, wraz z statystykami użytkownika
 * Program wymiany zdobytych punktów na rabaty 
 
+**Przykładowe scenariusze obsługi aplikacji**
+
+Jako użytkownik:
+1. Możliwość zalogowania się do systemu za pomocą konta Google
+2. Możliwość synchronizacji danych z systemu Google Fit
+3. Możliwość obserwacji swoich osiągnieć sportowych rejestrowanych przy pomocy Google Fit z poziomu interfejsu aplikacji
+4. Dostęp do statystyk i tabeli wyników 
+5. Możliwość wymiany zdobytych punktów na nagrody
+6. Wylogowanie się z aplikacji
+
+Jako administrator:
+_****Administrator ma dostęp do wszystkich funkcjonalności użytkownika****_
+dodatkowo:
+1. Możliwość edycji kolorystyki interfejsu z poziomu aplikacji
+2. Dodawania/edycja/usuwanie wybranych osiągnieć
+3. Blokowanie lub dezaktywacji kont użytkowników
