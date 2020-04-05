@@ -1,1 +1,5 @@
-O aplikacji:
+**O aplikacji**
+
+Źródła:
+
+Technologie:
