@@ -1,5 +1,13 @@
-**O aplikacji**
+_**O aplikacji**_
 
-Źródła:
+**Źródła:**
+https://publicdomainvectors.org/en/
 
-Technologie:
+**Technologie:**
+Spring
+Spring boot
+Spring security
+Google fit
+Boostrap
+Thymeleaf
+PostgreSQL
