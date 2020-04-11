@@ -1,1 +1,1 @@
--Spotkanie, niedziela 05.04.2020 10:00. Platforma Microsoft Teams.
+-Spotkanie z prowadzacym zajecia, niedziela 05.04.2020 10:00. Platforma Microsoft Teams.
