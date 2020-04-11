@@ -10,4 +10,5 @@ Spis treści
 * * [29-03-2020](https://github.com/RaqieT/gas/wiki/Spotkanie-29-03-2020)
 * * [31-03-2020](https://github.com/RaqieT/gas/wiki/Spotkanie-31-03-2020)
 * * [05-04-2020](https://github.com/RaqieT/gas/wiki/Spotkanie-05-04-2020)
+* * [08-04-2020](https://github.com/RaqieT/gas/wiki/Spotkanie-08-04-2020)
 * [O aplikacji](https://github.com/RaqieT/gas/wiki/O-aplikacji)
